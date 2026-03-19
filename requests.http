@@ -1,0 +1,20 @@
+### Get mentors
+GET http://localhost:8080/api/mentors
+### List events
+GET http://localhost:8080/api/events
+
+### List notifications
+GET http://localhost:8080/api/notifications
+
+### List connections
+GET http://localhost:8080/api/connections
+
+### Create a connection request
+POST http://localhost:8080/api/connections
+Content-Type: application/json
+
+{
+  "studentId": 123,
+  "mentorId": 6,
+  "message": "Hi Jimmy! I would love to connect and learn about being a pilot."
+}
